@@ -1,0 +1,78 @@
+### Example REST API requests for user management
+GET http://localhost:3000
+
+### Get all songs
+GET http://localhost:3000/songs
+
+### Get one song
+GET http://localhost:3000/songs/1
+
+### Create song
+POST http://localhost:3000/songs
+Content-Type: application/json
+
+{
+    "title": "New Song2",
+    "artist": "New Artist2",
+    "duration": "03:30",
+    "clips": [
+        {
+        "startTime": "00:00",
+        "endTime": "00:30"
+        },
+        {
+        "startTime": "01:00",
+        "endTime": "01:30"
+        }
+    ]
+}
+
+### Update song
+PUT http://localhost:3000/songs/2
+Content-Type: application/json
+
+{
+    "title": "Updated Song 2",
+    "artist": "Updated Artist 2",
+    "duration": "04:11",
+    "clips": [
+        {
+        "startTime": "00:00",
+        "endTime": "00:30"
+        },
+        {
+        "startTime": "01:00",
+        "endTime": "01:30"
+        }
+    ]
+}
+
+### Delete song
+DELETE http://localhost:3000/songs/4
+
+
+# ### Get all users
+# GET http://localhost:3000/users
+
+# ### Get one user
+# GET http://localhost:3000/users/1
+
+# ### Create user
+# POST http://localhost:3000/users
+# Content-Type: application/json
+
+# {
+#   "name": "Ahmed",
+#   "email": "ahmed@test.com"
+# }
+
+# ### Update user
+# PATCH http://localhost:3000/users/1
+# Content-Type: application/json
+
+# {
+#   "name": "Ali"
+# }
+
+# ### Delete user
+# DELETE http://localhost:3000/users/1
